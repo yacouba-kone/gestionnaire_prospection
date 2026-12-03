@@ -1,0 +1,14 @@
+Je souhaites créer un gestionnaire de prospection local, ce gestionnaire doit permettre de gérer efficacement le processus de mes différentes candidatures.
+Il doit faciciliter le suivi de mes candidatures, la planification des entretiens, les relances et la communication avec les recruteurs. Voici les différentes choses ou onglets que je souhaite inclure dans mon gestionnaire de candidature :
+1. Tableau de bord : Un aperçu global de toutes les candidatures en cours, avec des indicateurs clés tels que le nombre de candidatures envoyées, les entretiens programmés et les relances à effectuer.
+2. Gestion des candidatures : Un onglet dédié à la gestion de chaque candidature, permettant de mettre le lien vers l'offre, d'extraire les informations sur l'entretprise, le CV et ou la motivation envoyée, permettant de suivre l'état de chaque candidature, d'ajouter des notes, de joindre des documents et de planifier les prochaines étapes.
+3. Planification des entretiens : Un calendrier intégré pour planifier et suivre les entretiens, avec des rappels automatiques et la possibilité de synchroniser avec d'autres calendriers.
+4. Relances et communication : Un espace pour gérer les relances avec les recruteurs, permettant d'envoyer des emails personnalisés, de suivre les réponses et de garder un historique des communications.
+5. Rapports et statistiques : Un onglet pour générer des rapports sur les candidatures, les entretiens et les relances, afin d'analyser les performances et d'identifier les points à améliorer.
+6. Paramètres et personnalisation : Un espace pour configurer les préférences du gestionnaire de candidature, comme les notifications, les modèles d'email, et les paramètres de confidentialité.
+7. Sécurité et confidentialité : Des fonctionnalités pour assurer la sécurité des données des candidats et la conformité aux réglementations en matière de protection des données.
+8. Notifications et alertes : Un système de notifications pour m'informer des mises à jour importantes, des échéances à venir et des actions à entreprendre.
+9. Historique et archivage : Un onglet pour conserver un historique complet des candidatures, des entretiens et des communications, avec la possibilité d'archiver les candidatures terminées ou rejetées.
+10. Suivi des performances : Un onglet pour suivre les performances individuelles et collectives, avec des indicateurs de réussite et des suggestions d'amélioration.
+
+Je veux que ce gestionnaire soit intuitif, facile à utiliser. IL est complementement local et sera fait avec Streamlit pour l'interface utilisateur. Il doit être capable de fonctionner hors ligne et de stocker toutes les données localement sur mon ordinateur, sans dépendre d'une connexion internet.
